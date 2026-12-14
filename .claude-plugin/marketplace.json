@@ -1,0 +1,14 @@
+{
+  "name": "review-analysis-kit",
+  "owner": {
+    "name": "Zeb Visser",
+    "url": "https://www.linkedin.com/in/zeb-visser-81b470231/"
+  },
+  "plugins": [
+    {
+      "name": "review-analysis-kit",
+      "source": "./",
+      "description": "Seven Claude skills that turn reviews, forums and competitor ads into customer language, audience segments and a ranked angle bank."
+    }
+  ]
+}

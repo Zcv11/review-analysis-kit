@@ -1,0 +1,17 @@
+{
+  "name": "review-analysis-kit",
+  "version": "1.0.0",
+  "description": "Seven Claude skills that read the reviews, forums and competitor ads in your market and show you how your audience thinks, feels and talks. Start with research-director.",
+  "keywords": [
+    "market-research",
+    "customer-research",
+    "competitor-analysis",
+    "advertising",
+    "voice-of-customer"
+  ],
+  "author": {
+    "name": "Zeb Visser",
+    "url": "https://www.linkedin.com/in/zeb-visser-81b470231/"
+  },
+  "homepage": "https://github.com/zcv11/review-analysis-kit"
+}
